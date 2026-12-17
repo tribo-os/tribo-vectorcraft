@@ -1,6 +1,6 @@
 {
   "nome": "Tribo VectorCraft",
-  "versao": "0.25.3",
+  "versao": "0.25.3-2",
   "categoria": "Criação",
   "descricao": "Ilustração vetorial profissional em WebAssembly (Canvas), integrada ao Workspace e Pastas Remotas do Saci.",
   "licenca": "MIT OR Apache-2.0",
@@ -11,9 +11,7 @@
   "entrada": "index.html",
   "tipo": "web",
   "modulo": null,
-  "servicos": [
-    "vector.editor"
-  ],
+  "servicos": [],
   "dependencias": [],
   "permissoes": [],
   "mimeTypes": [
